@@ -1,4 +1,6 @@
 ---
+import { formatSeoDescription, formatSeoTitle } from '../../utils/seo';
+
 export interface Props {
   title: string;
   description: string;
@@ -26,19 +28,8 @@ const {
 const siteName = 'Sentra Alat Berat';
 const domain = 'https://sentraalatberat.com';
 
-const sanitizedRawTitle = title
-  .replace(/\s*[|—–]\s*/g, ' - ')
-  .replace(/\s+/g, ' ')
-  .trim();
-const formattedTitle = sanitizedRawTitle.includes(siteName)
-  ? sanitizedRawTitle
-  : `${sanitizedRawTitle} - ${siteName}`;
-
-const rawDesc = description
-  .replace(/\s*[|—–]\s*/g, ', ')
-  .replace(/\s+/g, ' ')
-  .trim();
-const sanitizedDescription = rawDesc.endsWith('.') ? rawDesc : `${rawDesc}.`;
+const formattedTitle = formatSeoTitle(title, siteName);
+const sanitizedDescription = formatSeoDescription(description);
 
 const fullImageUrl = image.startsWith('http')
   ? image
