@@ -1,0 +1,29 @@
+# Sentra Alat Berat
+
+> Penyedia solusi alat berat terpadu berbasis di Malang, Jawa Timur: penjualan alat berat baru dan rekondisi siap kerja, pengadaan spare part presisi sesuai nomor part dan PIN, layanan service teknisi panggilan, sewa alat berat proyek, serta pengadaan truk Hino untuk konstruksi, pekerjaan tanah, pertambangan, perkebunan, dan industri.
+
+## Layanan & Unit Utama
+
+- **Jual Alat Berat Baru & Bekas**: Pengadaan unit excavator, bulldozer, wheel loader, motor grader, vibro roller, dan dump truck dengan inspeksi mesin, hidrolik, dan dokumen.
+- **Jual Spare Part Alat Berat**: Pencarian dan pengadaan suku cadang mesin, hidrolik, dan undercarriage berdasarkan nomor part, PIN unit, atau foto fisik komponen.
+- **Service & Perbaikan Alat Berat**: Inspeksi berkala dan perbaikan langsung di lokasi proyek meliputi mesin diesel, sistem hidrolik, kelistrikan, dan undercarriage.
+- **Sewa Alat Berat Proyek**: Penyewaan unit harian dan bulanan untuk kebutuhan konstruksi, pembukaan lahan, pekerjaan tanah, dan pertambangan.
+- **Pengadaan Truk Hino**: Informasi dan pemesanan unit truk Hino untuk operasional angkutan proyek dan logistik.
+
+## Lokasi & Kontak
+
+- **Alamat Operasional**: Puncak Buring Indah, Kedungkandang, Malang, Jawa Timur
+- **Telepon / WhatsApp**: 0851 8300 3060
+
+## Halaman Publik Utama
+
+- [Beranda](https://sentraalatberat.com/): Ringkasan layanan alat berat, jenis unit, alur kerja, dan FAQ.
+- [Jual Alat Berat](https://sentraalatberat.com/jual-alat-berat/): Pengadaan unit alat berat baru dan bekas siap kerja.
+- [Spare Part Alat Berat](https://sentraalatberat.com/spare-part-alat-berat/): Pencarian dan pemesanan suku cadang alat berat.
+- [Service Alat Berat](https://sentraalatberat.com/service-alat-berat/): Layanan teknisi pemeriksaan dan perbaikan alat berat.
+- [Sewa Alat Berat](https://sentraalatberat.com/sewa-alat-berat/): Informasi dan pengajuan sewa alat berat proyek.
+- [Truk Hino](https://sentraalatberat.com/truk-hino/): Katalog unit truk Hino.
+- [Informasi Alat Berat](https://sentraalatberat.com/informasi-alat-berat/): Artikel panduan harga sewa excavator, tips membeli alat berat bekas, dan pemilihan spare part.
+- [Tentang Kami](https://sentraalatberat.com/tentang-kami/): Profil Sentra Alat Berat.
+- [Kontak](https://sentraalatberat.com/kontak/): Informasi konsultasi dan kontak resmi.
+- [Sitemap](https://sentraalatberat.com/sitemap-index.xml): Indeks lengkap halaman publik situs.
