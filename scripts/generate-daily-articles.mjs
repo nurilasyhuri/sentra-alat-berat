@@ -2,6 +2,150 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "spare\\s*part|suku\\s*cadang|filter|seal|undercarriage|hydraulic pump|bucket",
+    "tags": [
+      "supplier spare part alat berat oem",
+      "jual suku cadang excavator komatsu cat",
+      "harga spare part alat berat",
+      "toko spare part alat berat"
+    ],
+    "section": {
+      "heading": "Supplier Jual Spare Part Alat Berat OEM & Pengiriman Cepat",
+      "content": [
+        "Membutuhkan supplier jual spare part alat berat OEM maupun genuine untuk Excavator, Bulldozer, Wheel Loader, Dump Truck, dan Crane? Sentra Alat Berat menyediakan stok undercarriage, seal kit hidrolik, filter, pompa hidrolik, hingga komponen engine siap kirim ke seluruh lokasi proyek."
+      ],
+      "highlights": [
+        "Jual Spare Part Alat Berat Komatsu, Caterpillar, Kobelco, Hitachi, SANY & Volvo.",
+        "Garansi Kecocokan Part Number untuk meminimalkan downtime unit di lapangan.",
+        "Harga Supplier Kompetitif & Pengiriman Ekspres ke Proyek Tambang maupun Konstruksi."
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Bagaimana cara cek harga dan ketersediaan spare part alat berat di Sentra Alat Berat?",
+        "answer": "Kirimkan part number, merek, dan tipe unit alat berat Anda kepada tim kami untuk pengecekan stok cepat dan penawaran harga resmi."
+      },
+      {
+        "question": "Apakah tersedia pengiriman spare part alat berat ke lokasi tambang di luar Jawa?",
+        "answer": "Ya, kami rutin mengirim suku cadang alat berat via kargo udara maupun laut ke Kalimantan, Sumatera, Sulawesi, hingga Papua."
+      }
+    ]
+  },
+  {
+    "pattern": "service|servis|perbaikan|overhaul|mekanik|troubleshooting",
+    "tags": [
+      "jasa service alat berat panggilan",
+      "jasa overhaul mesin & hidrolik alat berat",
+      "bengkel alat berat berpengalaman",
+      "biaya service alat berat"
+    ],
+    "section": {
+      "heading": "Jasa Service Alat Berat Panggilan, Overhaul & Kontrak Maintenance",
+      "content": [
+        "Sedang mencari jasa service alat berat panggilan ke lokasi proyek, jasa overhaul engine & sistem hidrolik, atau kontrak maintenance armada? Tim mekanik berpengalaman Sentra Alat Berat siap menangani troubleshooting cepat agar produktivitas proyek tetap terjaga."
+      ],
+      "highlights": [
+        "Jasa Service & Overhaul Excavator, Bulldozer, Crane, Loader, Vibro & Forklift.",
+        "Layanan Mekanik On-Site ke Lokasi Proyek Konstruksi, Perkebunan & Tambang.",
+        "Estimasi Biaya Perbaikan Transparan lengkap dengan dukungan pengadaan spare part."
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Berapa biaya jasa service alat berat panggilan ke lokasi proyek?",
+        "answer": "Biaya service bergantung pada jenis kerusakan, kebutuhan penggantian suku cadang, serta jarak mobilisasi mekanik. Hubungi Sentra Alat Berat untuk konsultasi gejala kerusakan dan estimasi biaya."
+      },
+      {
+        "question": "Apakah jasa service alat berat mencakup perbaikan pompa hidrolik dan sistem elektrikal?",
+        "answer": "Ya, mekanik kami menangani perbaikan engine diesel, pompa dan silinder hidrolik, transmisi, undercarriage, hingga kelistrikan ECU alat berat."
+      }
+    ]
+  },
+  {
+    "pattern": "excavator|bulldozer|dozer|crane|dump truck|wheel loader|vibro|roller|forklift|grader|alat berat",
+    "tags": [
+      "jasa sewa alat berat per jam",
+      "jual alat berat baru & bekas",
+      "harga rental alat berat bulanan",
+      "vendor pengadaan alat berat"
+    ],
+    "section": {
+      "heading": "Jasa Sewa, Jual Beli & Harga Pengadaan Alat Berat Siap Kerja",
+      "content": [
+        "Membutuhkan jasa sewa/rental alat berat (per jam, harian, bulanan) atau mencari jual alat berat baru & bekas berkualitas siap kerja? Sentra Alat Berat menyediakan armada Excavator, Bulldozer, Mobile Crane, Dump Truck, Wheel Loader, Vibro Roller, hingga Forklift lengkap dengan operator ber-SIO dan dukungan mobilisasi nasional."
+      ],
+      "highlights": [
+        "Jasa Sewa Alat Berat All-In maupun Unit Only dengan kondisi mesin prima dan terawat.",
+        "Jual Alat Berat Baru & Rekondisi Berkualitas lengkap dokumen serta inspeksi teknis.",
+        "Harga Sewa & Jual Alat Berat Transparan dengan mobilisasi cepat ke lokasi proyek."
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Berapa harga sewa alat berat per jam atau per bulan di Sentra Alat Berat?",
+        "answer": "Tarif sewa alat berat ditentukan oleh jenis dan kapasitas unit, durasi kontrak (minimal jam/bulanan), skema include/exclude BBM & operator, serta biaya mobilisasi. Hubungi tim kami untuk daftar harga terbaru."
+      },
+      {
+        "question": "Apakah Sentra Alat Berat juga melayani jual beli dan pengadaan unit untuk proyek?",
+        "answer": "Ya, selain layanan rental, kami melayani jual beli alat berat baru maupun bekas terinspeksi beserta dukungan spare part dan servis purnajual."
+      }
+    ]
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "jasa sewa alat berat proyek",
+      "jual alat berat indonesia",
+      "harga rental alat berat",
+      "supplier spare part & service alat berat"
+    ],
+    "section": {
+      "heading": "Layanan Sewa, Jual, Spare Part & Service Alat Berat Satu Pintu",
+      "content": [
+        "Percayakan kebutuhan jasa sewa alat berat, pengadaan unit baru/bekas, spare part OEM, hingga jasa service mekanik kepada Sentra Alat Berat. Kami mendukung kelancaran proyek konstruksi, infrastruktur, perkebunan, dan pertambangan di seluruh Indonesia."
+      ],
+      "highlights": [
+        "Sewa & Jual Alat Berat Lengkap: Excavator, Bulldozer, Crane, Dump Truck, Loader & Vibro.",
+        "Dukungan Spare Part & Mekanik Panggilan untuk menjaga uptime operasional.",
+        "Penawaran Harga Resmi B2B & Konsultasi Pemilihan Kapasitas Alat Gratis."
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Bagaimana cara memesan jasa sewa atau membeli alat berat di Sentra Alat Berat?",
+        "answer": "Sampaikan jenis pekerjaan, kapasitas alat yang dibutuhkan, durasi, dan lokasi proyek kepada tim kami untuk mendapatkan rekomendasi unit serta penawaran harga resmi."
+      },
+      {
+        "question": "Apakah tersedia operator bersertifikat (SIO) dan dokumen SILO alat berat?",
+        "answer": "Ya, unit rental kami didukung operator berpengalaman bersertifikat dan kelengkapan standar keselamatan kerja proyek."
+      }
+    ]
+  }
+];
+function __enrichBuyingKeywordsTs(art) {
+  const combined = `${art.slug || ''} ${art.category || ''} ${art.title || ''} ${(art.tags || []).join(' ')}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+  const sections = Array.isArray(art.sections) ? [...art.sections] : [];
+  if (!sections.some((s) => s.heading === rule.section.heading)) {
+    sections.push(rule.section);
+  }
+  const faqs = Array.isArray(art.faqs) ? [...art.faqs] : [];
+  const existingQs = new Set(faqs.map((f) => (f.question || '').toLowerCase()));
+  for (const faq of rule.faqs) {
+    if (!existingQs.has((faq.question || '').toLowerCase())) {
+      faqs.push(faq);
+    }
+  }
+  const existingTags = Array.isArray(art.tags) ? art.tags : [];
+  const lowerTags = new Set(existingTags.map((t) => t.toLowerCase()));
+  const tags = [...existingTags, ...rule.tags.filter((t) => !lowerTags.has(t.toLowerCase()))];
+  return { ...art, tags, sections, faqs };
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -699,6 +843,7 @@ export function generateDailyArticles(count = 3) {
 
   // Format new articles code
   const newArticlesCode = toPublish
+    .map(__enrichBuyingKeywordsTs)
     .map((art) => {
       return `  {
     slug: '${art.slug}',
