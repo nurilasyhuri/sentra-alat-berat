@@ -5,9 +5,9 @@ import { buildBreadcrumbSchema, buildFaqSchema } from '../../utils/seo';
 import { buildGeneralInquiryUrl } from '../../utils/whatsapp';
 import { getAllPublishedArticles } from '../../data/articlesData';
 
-const title = 'Pusat Informasi, Panduan & FAQ Proyek - Sentra Alat Berat';
+const title = 'Jasa Sewa, Jual, Spare Part & Service Alat Berat - Sentra Alat Berat';
 const description =
-  'Pusat artikel panduan teknis, faktor biaya sewa excavator, inspeksi unit bekas, pemilihan spare part, dan FAQ layanan Sentra Alat Berat.';
+  'Informasi harga jasa sewa alat berat, jual excavator & dump truck baru/bekas, supplier spare part OEM, serta jasa service alat berat di Sentra Alat Berat.';
 
 const jsonLd = [
   buildBreadcrumbSchema([
@@ -17,46 +17,48 @@ const jsonLd = [
   buildFaqSchema(BUSINESS_INFO.faqs),
 ];
 
-const dynamicArticles = getAllPublishedArticles().map((a) => ({
-  slug: `/informasi-alat-berat/${a.slug}/`,
-  title: a.title,
-  excerpt: a.metaDescription,
-  image: a.image,
-  alt: a.imageAlt,
-  relatedService: a.relatedService,
-  tags: a.tags,
-}));
+const dynamicArticles = [...getAllPublishedArticles()]
+  .sort((a, b) => new Date(b.datePublished).getTime() - new Date(a.datePublished).getTime())
+  .map((a) => ({
+    slug: `/informasi-alat-berat/${a.slug}/`,
+    title: a.title,
+    excerpt: a.metaDescription,
+    image: a.image,
+    alt: a.imageAlt,
+    relatedService: a.relatedService,
+    tags: a.tags,
+  }));
 
 const legacyArticles = [
   {
     slug: '/informasi-alat-berat/harga-sewa-excavator/',
-    title: 'Berapa Harga Sewa Excavator? Ini Faktor yang Menentukan Biayanya',
+    title: 'Daftar Harga & Jasa Sewa Excavator per Jam/Bulan untuk Proyek',
     excerpt:
-      'Ketahui faktor yang memengaruhi harga sewa excavator, biaya operator, BBM, mobilisasi, durasi kerja, dan checklist meminta penawaran.',
+      'Cek rincian harga sewa excavator, biaya operator, BBM, mobilisasi, durasi kerja, dan cara pengajuan penawaran sewa alat berat resmi.',
     image: '/images/services/sewa-alat-berat.webp',
-    alt: 'Panduan faktor penentu harga sewa excavator dan komponen biaya proyek',
+    alt: 'Layanan jasa sewa excavator dan rincian harga sewa proyek',
     relatedService: { label: 'Layanan Sewa Alat Berat', href: '/sewa-alat-berat/' },
-    tags: ['#sewa-excavator', '#biaya-proyek', '#mobilisasi-unit'],
+    tags: ['#jasa-sewa-excavator', '#harga-sewa-alat-berat', '#mobilisasi-unit'],
   },
   {
     slug: '/informasi-alat-berat/tips-membeli-excavator-bekas/',
-    title: 'Tips Membeli Excavator Bekas agar Sesuai Kebutuhan Proyek',
+    title: 'Jual Excavator Bekas Siap Kerja: Cek Mesin, Hidrolik & Harga Unit',
     excerpt:
-      'Pelajari pemeriksaan mesin, sistem hidrolik, undercarriage, jam kerja, dokumen, dan uji fungsi sebelum membeli excavator bekas.',
+      'Cari jual excavator bekas berkualitas untuk proyek? Cek standar inspeksi mesin, hidrolik, undercarriage, jam kerja, dan dokumen unit sebelum transaksi.',
     image: '/images/services/jual-alat-berat.webp',
-    alt: 'Panduan inspeksi teknis mesin, hidrolik, dan undercarriage excavator bekas',
+    alt: 'Inspeksi teknis unit jual excavator bekas siap kerja',
     relatedService: { label: 'Layanan Jual Alat Berat', href: '/jual-alat-berat/' },
-    tags: ['#excavator-bekas', '#inspeksi-unit', '#jual-alat-berat'],
+    tags: ['#jual-excavator-bekas', '#jual-alat-berat', '#inspeksi-unit'],
   },
   {
     slug: '/informasi-alat-berat/cara-memilih-spare-part-alat-berat/',
-    title: 'Cara Memilih Spare Part Alat Berat yang Tepat',
+    title: 'Supplier Jual Spare Part Alat Berat OEM & Genuine by Part Number',
     excerpt:
-      'Panduan memilih spare part alat berat berdasarkan model unit, nomor part, nomor seri PIN, kompatibilitas, kualitas, dan kebutuhan perawatan.',
+      'Cari supplier jual spare part alat berat Komatsu, CAT, Kobelco & Hitachi? Pastikan kecocokan nomor part, serial PIN, kualitas OEM, dan pengiriman cepat.',
     image: '/images/services/spare-part-alat-berat.webp',
-    alt: 'Panduan memilih spare part alat berat berdasarkan nomor part dan nomor seri unit',
+    alt: 'Supplier jual spare part alat berat berdasarkan nomor part dan nomor seri unit',
     relatedService: { label: 'Layanan Jual Spare Part', href: '/spare-part-alat-berat/' },
-    tags: ['#spare-part', '#nomor-part', '#perawatan-unit'],
+    tags: ['#jual-spare-part-alat-berat', '#supplier-spare-part-oem', '#nomor-part'],
   },
 ];
 
@@ -77,10 +79,10 @@ const waUrl = buildGeneralInquiryUrl('Konsultasi Teknis & Informasi Alat Berat')
 
       <div class="max-w-3xl space-y-5">
         <h1 class="text-[30px] leading-[36px] tracking-[-0.75px] md:text-[48px] md:leading-[48px] md:tracking-[-1.2px] lg:text-[54px] lg:leading-[56px] font-bold text-white">
-          Pusat Informasi &amp; Panduan Alat Berat
+          Jasa Sewa, Jual, Spare Part &amp; Service Alat Berat
         </h1>
         <p class="text-[14px] leading-[22.75px] md:text-[16px] md:leading-[24px] text-slate-300">
-          Kumpulan panduan teknis untuk membantu Anda merencanakan anggaran sewa excavator, memeriksa kondisi unit bekas sebelum transaksi, mencocokkan nomor part suku cadang, serta memahami prosedur layanan di Sentra Alat Berat.
+          Katalog informasi harga sewa excavator &amp; alat berat, jual beli unit baru maupun bekas, supplier spare part OEM by part number, serta jasa service &amp; overhaul mekanik panggilan dari Sentra Alat Berat.
         </p>
       </div>
     </div>
@@ -91,7 +93,7 @@ const waUrl = buildGeneralInquiryUrl('Konsultasi Teknis & Informasi Alat Berat')
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <h2 class="text-[24px] leading-[32px] tracking-[-0.6px] md:text-[30px] md:leading-[36px] font-bold text-slate-950">
-          Panduan Pembelian, Sewa &amp; Suku Cadang
+          Layanan Sewa, Jual Unit, Suku Cadang &amp; Overhaul
         </h2>
         <p class="text-xs text-slate-600 max-w-md">
           Setiap panduan disusun agar tim pengadaan, kontraktor, dan pemilik unit dapat menyiapkan spesifikasi secara terukur sebelum meminta penawaran.

@@ -768,7 +768,7 @@ export const INITIAL_SEO_ARTICLES: SeoArticle[] = [
   },
   {
     "slug": "daftar-harga-sewa-alat-berat-lengkap",
-    "title": "Jasa Sewa & Jual Lengkap Harga Sewa Alat Berat 2026: Excavator, Loader & Grader",
+    "title": "Daftar Harga & Jasa Sewa Alat Berat 2026: Excavator, Loader & Grader",
     "metaDescription": "Referensi estimasi tarif sewa alat berat 2026 di Indonesia: excavator PC200, bulldozer D85, wheel loader, vibro roller, grader, dan dump truck tronton. Transparan & realistis.",
     "h1": "Jasa Sewa & Jual Lengkap Harga Sewa Alat Berat 2026: Excavator, Loader, Grader, Vibro & Dump Truck",
     "leadParagraph": "Menyusun Rencana Anggaran Biaya (RAB) proyek infrastruktur, perumahan, maupun pertambangan sering kali terkendala angka tarif alat berat yang tidak realistis. Jika patokan harga terlalu rendah, kontraktor akan tekor di lapangan; sebaliknya jika terlalu tinggi, proposal tender bisa kalah saing. Berikut rangkuman tarif pasar sewa alat berat 2026 di Indonesia yang biasa digunakan para estimator proyek berpengalaman.",
@@ -1532,7 +1532,7 @@ export const INITIAL_SEO_ARTICLES: SeoArticle[] = [
   },
   {
     "slug": "panduan-ganti-undercarriage-alat-berat",
-    "title": "Supplier & Jual Ganti Spare Part Undercarriage: Track Shoe, Roller & Sprocket",
+    "title": "Supplier Spare Part & Jasa Ganti Undercarriage: Track Shoe, Roller & Sprocket",
     "metaDescription": "Cara memeriksa tingkat keausan undercarriage alat berat crawler (excavator & bulldozer). Spesifikasi suku cadang track shoe, link, idler, dan sprocket.",
     "h1": "Supplier & Jual Penggantian Suku Cadang Undercarriage Alat Berat Se-Indonesia",
     "leadParagraph": "Tahukah Anda bahwa hampir 50% dari total pengeluaran biaya perawatan alat berat crawler (tipe rantai besi) tersedot untuk sistem kaki-kaki atau undercarriage? Di area kerja berpasir kuarsa tajam atau tanah cadas tambang, gesekan besi ketemu batu terjadi setiap detik. Memahami batas toleransi aus komponen undercarriage adalah kunci agar dompet perusahaan tidak kebobolan akibat kerusakan berantai pada final drive motor.",
