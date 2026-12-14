@@ -21,12 +21,13 @@ const { truck } = Astro.props;
 const relatedTrucks = getRelatedHinoTrucks(truck.slug, 3);
 const waUrl = generateGeneralInquiryUrl(`Konsultasi Sewa / Beli ${truck.name}`);
 
-// Title crafting strictly 55-70 chars with ' - ' separator
-let pageTitle = `${truck.name} - Truk Hino - Sentra Alat Berat`;
+// Title crafting with buying keywords (55-70 chars target)
+let pageTitle = `Jual & Sewa ${truck.name} - Harga & Spesifikasi - Sentra Alat Berat`;
+if (pageTitle.length > 70) {
+  pageTitle = `Jual & Sewa ${truck.name} - Sentra Alat Berat`;
+}
 if (pageTitle.length < 55) {
-  pageTitle = `Spesifikasi ${truck.name} - Truk Hino - Sentra Alat Berat`;
-} else if (pageTitle.length > 70) {
-  pageTitle = `${truck.name} - Sentra Alat Berat`;
+  pageTitle = `Jual & Sewa ${truck.name} Baru & Bekas - Sentra Alat Berat`;
 }
 
 // Meta description crafting strictly 120-155 chars ending with period
@@ -84,7 +85,7 @@ const paragraphs = truck.description.split('\n\n').filter(Boolean);
             </div>
 
             <h1 class="text-[28px] leading-[34px] tracking-[-0.75px] md:text-[40px] md:leading-[46px] font-bold text-white">
-              {truck.name}
+              Jual &amp; Sewa {truck.name}
             </h1>
 
             <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">

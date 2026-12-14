@@ -361,7 +361,9 @@ export function getArticleSchema(article: {
     datePublished: article.publishDate,
     dateModified: article.updatedDate || article.publishDate,
     author: {
-      '@type': 'Person',
+      '@type': /^(tim|team|sentra\s+alat)/i.test(article.author || 'Tim Teknis Sentra Alat Berat')
+        ? 'Organization'
+        : 'Person',
       name: article.author || 'Tim Teknis Sentra Alat Berat',
       url: `${CANONICAL_BASE}/tentang-kami/`,
     },

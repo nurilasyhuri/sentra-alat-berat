@@ -1,5 +1,37 @@
 {
   "framework": "astro",
   "buildCommand": "astro check && astro build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/informasi-alat-berat/sewa-motor-grader-tambang-kalimantan-timur-:id",
+      "destination": "/informasi-alat-berat/sewa-motor-grader-perataan-jalan-hauling/",
+      "permanent": true
+    },
+    {
+      "source": "/informasi-alat-berat/sewa-motor-grader-tambang-kalimantan-timur-:id/",
+      "destination": "/informasi-alat-berat/sewa-motor-grader-perataan-jalan-hauling/",
+      "permanent": true
+    },
+    {
+      "source": "/informasi-alat-berat/sewa-vibro-padfoot-lempung-sumatera-selatan-:id",
+      "destination": "/informasi-alat-berat/sewa-vibro-roller-pemadatan-jalan/",
+      "permanent": true
+    },
+    {
+      "source": "/informasi-alat-berat/sewa-vibro-padfoot-lempung-sumatera-selatan-:id/",
+      "destination": "/informasi-alat-berat/sewa-vibro-roller-pemadatan-jalan/",
+      "permanent": true
+    },
+    {
+      "source": "/informasi-alat-berat/sewa-mini-excavator-pc50-jawa-timur-:id",
+      "destination": "/informasi-alat-berat/sewa-mini-excavator-pc50-proyek-perkotaan/",
+      "permanent": true
+    },
+    {
+      "source": "/informasi-alat-berat/sewa-mini-excavator-pc50-jawa-timur-:id/",
+      "destination": "/informasi-alat-berat/sewa-mini-excavator-pc50-proyek-perkotaan/",
+      "permanent": true
+    }
+  ]
 }
