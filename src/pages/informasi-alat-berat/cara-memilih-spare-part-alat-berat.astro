@@ -1,13 +1,34 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { BUSINESS_INFO } from '../../data/businessInfo';
-import { buildArticleSchema, buildBreadcrumbSchema } from '../../utils/seo';
+import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema } from '../../utils/seo';
 import { buildGeneralInquiryUrl } from '../../utils/whatsapp';
 
 const title = 'Supplier Jual Spare Part Alat Berat OEM & Genuine - Sentra Alat Berat';
 const description =
   'Cari supplier jual spare part alat berat OEM & genuine by part number? Cek kecocokan model unit, nomor seri PIN, harga, dan pengiriman cepat ke lokasi proyek.';
 const canonicalPath = '/informasi-alat-berat/cara-memilih-spare-part-alat-berat/';
+
+const faqs = [
+  {
+    q: 'Apakah bisa pesan spare part alat berat jika part number sudah hilang atau tidak terbaca?',
+    a: 'Bisa. Kirimkan foto nameplate/PIN unit (merek, model, nomor seri) beserta foto fisik komponen lama dari beberapa sudut agar tim kami dapat mencocokkannya melalui part book resmi.',
+  },
+  {
+    q: 'Apa bedanya spare part Genuine, OEM, dan Aftermarket?',
+    a: 'Genuine adalah suku cadang berlogo pabrikan alat berat (Komatsu/CAT/Hitachi), OEM diproduksi oleh pabrik pembuat komponen asli dengan standar setara namun harga lebih hemat, sedangkan Aftermarket bervariasi mutunya sehingga perlu kurasi supplier.',
+  },
+  {
+    q: 'Apakah Sentra Alat Berat melayani pengiriman spare part ke luar Pulau Jawa?',
+    a: 'Ya, pengiriman tersedia ke seluruh Indonesia (Sumatera, Kalimantan, Sulawesi, hingga Papua) via kargo udara kilat maupun ekspedisi darat/laut sesuai urgensi downtime proyek.',
+  },
+];
+
+const partComparison = [
+  { grade: 'Genuine (Asli Pabrikan)', kelebihan: 'Presisi 100%, umur pakai terpanjang', cocokUntuk: 'Injector common rail, main pump, ECU & sensor vital' },
+  { grade: 'OEM Heavy-Duty', kelebihan: 'Standar setara pabrikan, harga lebih efisien', cocokUntuk: 'Filter solar/oli, seal kit NOK, komponen undercarriage' },
+  { grade: 'Aftermarket Terkurasi', kelebihan: 'Ekonomis & ketersediaan cepat', cocokUntuk: 'Kuku bucket (tooth), bolt/nut, komponen non-kritis' },
+];
 
 const jsonLd = [
   buildBreadcrumbSchema([
@@ -21,8 +42,9 @@ const jsonLd = [
     path: canonicalPath,
     image: '/images/services/spare-part-alat-berat.webp',
     datePublished: '2026-10-20',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-15',
   }),
+  buildFaqSchema(faqs),
 ];
 
 const guides = [
@@ -92,6 +114,36 @@ const waUrl = buildGeneralInquiryUrl('Pencarian Spare Part Alat Berat');
         </figcaption>
       </figure>
 
+      <!-- Answer-First Summary & Grade Table (GEO) -->
+      <section class="rounded-2xl bg-amber-50/80 border border-amber-200 p-6 sm:p-7 space-y-4">
+        <h2 class="text-[20px] leading-[28px] md:text-[24px] md:leading-[32px] font-bold text-slate-950">
+          Jawaban Singkat: Cara Pesan Spare Part Alat Berat yang 100% Presisi
+        </h2>
+        <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+          Untuk menghindari kesalahan kirim dan downtime berulang, siapkan 3 data utama sebelum memesan spare part: nomor part (part number), model &amp; nomor seri (PIN) unit, atau foto fisik komponen lama. Pilih kelas kualitas (Genuine, OEM, atau Aftermarket) sesuai tingkat kekritisan sistem mesin dan hidrolik.
+        </p>
+        <div class="overflow-x-auto rounded-xl border border-amber-200/90 bg-white">
+          <table class="w-full text-left text-xs sm:text-sm text-slate-700 border-collapse">
+            <thead class="bg-slate-900 text-white">
+              <tr>
+                <th class="px-4 py-3 font-semibold">Kelas Suku Cadang</th>
+                <th class="px-4 py-3 font-semibold">Keunggulan Utama</th>
+                <th class="px-4 py-3 font-semibold">Rekomendasi Komponen</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              {partComparison.map((row) => (
+                <tr class="hover:bg-slate-50">
+                  <td class="px-4 py-3 font-semibold text-slate-950">{row.grade}</td>
+                  <td class="px-4 py-3">{row.kelebihan}</td>
+                  <td class="px-4 py-3">{row.cocokUntuk}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <!-- Guide Sections -->
       <section class="space-y-5">
         <h2 class="text-[22px] leading-[30px] md:text-[28px] md:leading-[36px] font-bold text-slate-950">
@@ -107,6 +159,21 @@ const waUrl = buildGeneralInquiryUrl('Pencarian Spare Part Alat Berat');
               <p class="text-sm text-slate-700 leading-relaxed">
                 {g.body}
               </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="space-y-4">
+        <h2 class="text-[22px] leading-[30px] md:text-[26px] md:leading-[34px] font-bold text-slate-950">
+          Pertanyaan Umum Pemesanan Spare Part Alat Berat
+        </h2>
+        <div class="space-y-3">
+          {faqs.map((item) => (
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 space-y-1.5">
+              <h3 class="text-sm sm:text-base font-bold text-slate-950">{item.q}</h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">{item.a}</p>
             </div>
           ))}
         </div>

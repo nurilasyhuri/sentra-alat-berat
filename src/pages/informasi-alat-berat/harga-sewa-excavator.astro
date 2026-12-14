@@ -1,13 +1,36 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { BUSINESS_INFO } from '../../data/businessInfo';
-import { buildArticleSchema, buildBreadcrumbSchema } from '../../utils/seo';
+import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema } from '../../utils/seo';
 import { buildGeneralInquiryUrl } from '../../utils/whatsapp';
 
 const title = 'Daftar Harga & Jasa Sewa Excavator per Jam/Bulan - Sentra Alat Berat';
 const description =
   'Cek daftar harga & jasa sewa excavator proyek (PC50, PC75, PC200, Long Arm, Breaker), biaya operator, BBM, mobilisasi, dan penawaran resmi Sentra Alat Berat.';
 const canonicalPath = '/informasi-alat-berat/harga-sewa-excavator/';
+
+const faqs = [
+  {
+    q: 'Berapa minimal durasi sewa excavator untuk proyek?',
+    a: 'Umumnya minimal sewa 50–100 jam kerja untuk proyek jangka pendek, atau kontrak bulanan 200 jam kerja (HM) dengan tarif per jam yang lebih ekonomis.',
+  },
+  {
+    q: 'Apa saja komponen biaya di luar tarif sewa per jam excavator?',
+    a: 'Komponen tambahan yang biasanya dihitung terpisah meliputi biaya mobilisasi-demobilisasi trailer lowbed/towing, uang makan operator, dan suplai BBM solar (kecuali disepakati paket all-in).',
+  },
+  {
+    q: 'Bagaimana memilih antara excavator PC50, PC75, dan PC200?',
+    a: 'Gunakan PC50/PC75 untuk galian drainase kota dan gang sempit (lebar akses <3 m), sedangkan PC200 kelas 20 ton adalah standar paling efisien untuk cut & fill, perumahan skala besar, dan pekerjaan jalan.',
+  },
+];
+
+const excavatorClasses = [
+  { kelas: 'Mini Excavator PC50 / PC55', bobot: '5–5,5 Ton', bucket: '0,18–0,22 m³', solar: '4–6 L/jam', cocok: 'Drainase kota, U-ditch, gang sempit' },
+  { kelas: 'Excavator PC75 / PC78', bobot: '7,5–8 Ton', bucket: '0,28–0,35 m³', solar: '7–9 L/jam', cocok: 'Perumahan, pondasi, parit kebun' },
+  { kelas: 'Excavator PC200 Standard', bobot: '20 Ton', bucket: '0,8–0,93 m³', solar: '14–18 L/jam', cocok: 'Cut & fill, jalan tol, galian massal' },
+  { kelas: 'Excavator Long Arm (SLF)', bobot: '20–22 Ton', bucket: '0,4–0,5 m³', solar: '15–18 L/jam', cocok: 'Normalisasi sungai, tambak, basement' },
+  { kelas: 'Excavator Breaker PC200', bobot: '20 Ton + Breaker', bucket: 'Chisel 140 mm', solar: '16–20 L/jam', cocok: 'Pecah batu cadas, bongkar beton' },
+];
 
 const jsonLd = [
   buildBreadcrumbSchema([
@@ -21,8 +44,9 @@ const jsonLd = [
     path: canonicalPath,
     image: '/images/services/sewa-alat-berat.webp',
     datePublished: '2026-10-20',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-15',
   }),
+  buildFaqSchema(faqs),
 ];
 
 const checklistItems = [
@@ -77,6 +101,40 @@ const waUrl = buildGeneralInquiryUrl('Sewa Excavator Proyek');
           Pemilihan kelas kapasitas excavator, durasi kerja, dan skema mobilisasi menentukan struktur biaya sewa secara keseluruhan.
         </figcaption>
       </figure>
+
+      <!-- Answer-First Summary & Comparison Table (GEO) -->
+      <section class="rounded-2xl bg-amber-50/80 border border-amber-200 p-6 sm:p-7 space-y-4">
+        <h2 class="text-[20px] leading-[28px] md:text-[24px] md:leading-[32px] font-bold text-slate-950">
+          Jawaban Singkat: Struktur Harga &amp; Pilihan Kelas Sewa Excavator
+        </h2>
+        <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+          Tarif sewa excavator dihitung berdasarkan jam kerja mesin (HM) dengan skema minimal 50–100 jam (jangka pendek) atau 200 jam/bulan (kontrak bulanan). Total biaya proyek terdiri dari sewa unit, mobilisasi-demobilisasi trailer, uang makan operator, dan BBM solar (atau paket all-in sesuai kesepakatan).
+        </p>
+        <div class="overflow-x-auto rounded-xl border border-amber-200/90 bg-white">
+          <table class="w-full text-left text-xs sm:text-sm text-slate-700 border-collapse">
+            <thead class="bg-slate-900 text-white">
+              <tr>
+                <th class="px-4 py-3 font-semibold">Kelas Unit</th>
+                <th class="px-4 py-3 font-semibold">Bobot</th>
+                <th class="px-4 py-3 font-semibold">Kapasitas</th>
+                <th class="px-4 py-3 font-semibold">Est. Solar</th>
+                <th class="px-4 py-3 font-semibold">Cocok Untuk</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              {excavatorClasses.map((row) => (
+                <tr class="hover:bg-slate-50">
+                  <td class="px-4 py-3 font-semibold text-slate-950">{row.kelas}</td>
+                  <td class="px-4 py-3">{row.bobot}</td>
+                  <td class="px-4 py-3">{row.bucket}</td>
+                  <td class="px-4 py-3">{row.solar}</td>
+                  <td class="px-4 py-3">{row.cocok}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <!-- Section: Apa Saja yang Memengaruhi Harga Sewa Excavator? -->
       <section class="space-y-6">
@@ -159,6 +217,21 @@ const waUrl = buildGeneralInquiryUrl('Sewa Excavator Proyek');
             </li>
           ))}
         </ol>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="space-y-4">
+        <h2 class="text-[22px] leading-[30px] md:text-[26px] md:leading-[34px] font-bold text-slate-950">
+          Pertanyaan Umum Sewa Excavator Proyek
+        </h2>
+        <div class="space-y-3">
+          {faqs.map((item) => (
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 space-y-1.5">
+              <h3 class="text-sm sm:text-base font-bold text-slate-950">{item.q}</h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">{item.a}</p>
+            </div>
+          ))}
+        </div>
       </section>
 
       <!-- Related Internal Links + Inline Typographic Tags -->

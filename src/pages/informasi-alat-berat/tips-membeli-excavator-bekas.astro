@@ -1,13 +1,35 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { BUSINESS_INFO } from '../../data/businessInfo';
-import { buildArticleSchema, buildBreadcrumbSchema } from '../../utils/seo';
+import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema } from '../../utils/seo';
 import { buildGeneralInquiryUrl } from '../../utils/whatsapp';
 
 const title = 'Jual Excavator Bekas Siap Kerja & Cek Inspeksi Unit - Sentra Alat Berat';
 const description =
   'Cari jual excavator bekas siap kerja dan berkualitas untuk proyek? Cek inspeksi mesin, hidrolik, undercarriage, jam kerja, dokumen, dan penawaran Sentra Alat Berat.';
 const canonicalPath = '/informasi-alat-berat/tips-membeli-excavator-bekas/';
+
+const faqs = [
+  {
+    q: 'Berapa jam kerja (HM) ideal untuk membeli excavator bekas?',
+    a: 'Excavator bekas dengan 3.000–7.000 HM umumnya masih berada di masa produktif optimal sebelum jadwal general overhaul besar (8.000–12.000 HM), selama riwayat ganti oli dan filter terjaga.',
+  },
+  {
+    q: 'Komponen apa yang paling mahal perbaikannya jika luput saat inspeksi?',
+    a: 'Tiga pos biaya perbaikan terbesar pada excavator bekas adalah main hydraulic pump, general overhaul mesin diesel common rail, dan penggantian 1 set lengkap undercarriage (track link, roller, idler, sprocket).',
+  },
+  {
+    q: 'Apakah Sentra Alat Berat melayani inspeksi dan penjualan unit bekas siap kerja?',
+    a: 'Ya, Sentra Alat Berat menyediakan unit excavator bekas terinspeksi mesin, hidrolik, undercarriage, dan kelengkapan dokumen siap kirim ke lokasi proyek di seluruh Indonesia.',
+  },
+];
+
+const inspectionMatrix = [
+  { sistem: 'Mesin Diesel & Pendingin', indikatorAman: 'Starter mudah, asap bersih, suhu kerja stabil', tandaBahaya: 'Blow-by tinggi, asap putih/biru pekat, oli bercampur air' },
+  { sistem: 'Pompa & Silinder Hidrolik', indikatorAman: 'Gerakan responsif, tidak ada drift saat boom ditahan', tandaBahaya: 'Gerakan loyo saat oli panas, rembesan oli di rod silinder' },
+  { sistem: 'Undercarriage (Kaki-kaki)', indikatorAman: 'Sisa keausan pin/bushing & shoe >50%, sprocket runcing normal', tandaBahaya: 'Link retak, roller macet/bocor oli, gigi sprocket tajam' },
+  { sistem: 'Struktur Boom, Arm & Swing', indikatorAman: 'Sambungan pin rapat, tidak ada bekas las retak struktural', tandaBahaya: 'Retak rambut di pangkal boom, swing bearing oblak parah' },
+];
 
 const jsonLd = [
   buildBreadcrumbSchema([
@@ -21,8 +43,9 @@ const jsonLd = [
     path: canonicalPath,
     image: '/images/services/jual-alat-berat.webp',
     datePublished: '2026-10-20',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-15',
   }),
+  buildFaqSchema(faqs),
 ];
 
 const inspectionSteps = [
@@ -100,6 +123,36 @@ const waUrl = buildGeneralInquiryUrl('Pembelian Excavator / Alat Berat');
         </figcaption>
       </figure>
 
+      <!-- Answer-First Summary & Inspection Matrix (GEO) -->
+      <section class="rounded-2xl bg-amber-50/80 border border-amber-200 p-6 sm:p-7 space-y-4">
+        <h2 class="text-[20px] leading-[28px] md:text-[24px] md:leading-[32px] font-bold text-slate-950">
+          Jawaban Singkat: 4 Titik Wajib Cek Sebelum Beli Excavator Bekas
+        </h2>
+        <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+          Membeli excavator bekas dapat menghemat modal awal 35%–50% dibanding unit baru, asalkan lolos inspeksi 4 sistem utama: mesin diesel (kompresi &amp; blow-by), tekanan pompa hidrolik saat oli panas, sisa umur pakai undercarriage, serta kesesuaian nomor seri (PIN) dan dokumen kepemilikan.
+        </p>
+        <div class="overflow-x-auto rounded-xl border border-amber-200/90 bg-white">
+          <table class="w-full text-left text-xs sm:text-sm text-slate-700 border-collapse">
+            <thead class="bg-slate-900 text-white">
+              <tr>
+                <th class="px-4 py-3 font-semibold">Sistem Unit</th>
+                <th class="px-4 py-3 font-semibold">Indikator Siap Kerja</th>
+                <th class="px-4 py-3 font-semibold">Tanda Bahaya (Perlu Rekondisi)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              {inspectionMatrix.map((row) => (
+                <tr class="hover:bg-slate-50">
+                  <td class="px-4 py-3 font-semibold text-slate-950">{row.sistem}</td>
+                  <td class="px-4 py-3">{row.indikatorAman}</td>
+                  <td class="px-4 py-3">{row.tandaBahaya}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <!-- 7 Inspection Steps -->
       <section class="space-y-5">
         <h2 class="text-[22px] leading-[30px] md:text-[28px] md:leading-[36px] font-bold text-slate-950">
@@ -128,6 +181,21 @@ const waUrl = buildGeneralInquiryUrl('Pembelian Excavator / Alat Berat');
         <p class="text-sm text-slate-300 leading-relaxed">
           Keputusan membeli excavator bekas sebaiknya didasarkan pada gabungan kondisi aktual, spesifikasi, riwayat, dokumen, kebutuhan proyek, dan biaya kepemilikan. Jangan ragu meminta informasi tambahan jika ada hal yang belum jelas.
         </p>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="space-y-4">
+        <h2 class="text-[22px] leading-[30px] md:text-[26px] md:leading-[34px] font-bold text-slate-950">
+          Pertanyaan Umum Pembelian Excavator Bekas
+        </h2>
+        <div class="space-y-3">
+          {faqs.map((item) => (
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 space-y-1.5">
+              <h3 class="text-sm sm:text-base font-bold text-slate-950">{item.q}</h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">{item.a}</p>
+            </div>
+          ))}
+        </div>
       </section>
 
       <!-- Related Internal Links + Inline Typographic Tags -->
