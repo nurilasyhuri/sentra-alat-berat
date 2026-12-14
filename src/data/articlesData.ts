@@ -17232,6 +17232,281 @@ export const INITIAL_SEO_ARTICLES: SeoArticle[] = [
         context: 'Dapatkan rincian penawaran tertulis dengan menghubungi',
       },
     ],
+  },
+  {
+    slug: 'sewa-bulldozer-rawa-lgp-lahan-gambut',
+    title: "Sewa Bulldozer Rawa LGP untuk Pembersihan Lahan Gambut & Kanal Sawit",
+    metaDescription: "Rental bulldozer rawa tipe LGP (Low Ground Pressure) bertapak sepatu lebar untuk pembukaan perkebunan kelapa sawit di tanah gambut lunak se-Indonesia.",
+    h1: "Sewa Bulldozer Rawa LGP untuk Pembukaan Lahan Gambut & Perkebunan Se-Indonesia",
+    leadParagraph: "Membuka lahan gambut untuk perkebunan kelapa sawit atau penataan kanal drainase di wilayah Riau, Jambi, maupun Kalimantan Barat memiliki tantangan yang sangat khas: daya dukung tanahnya sangat rendah. Bulldozer standar berbobot 20 ton bertapak sepatu sempit dijamin langsung amblas ke dalam kubangan gambut. Solusi satu-satunya adalah mengerahkan Bulldozer Rawa bertipe LGP (Low Ground Pressure) seperti Komatsu D85P atau D65P.",
+    image: '/images/units/bulldozer.webp',
+    imageAlt: "Bulldozer rawa tipe LGP melintasi lahan gambut lunak tanpa amblas",
+    imageCaption: "Bulldozer rawa LGP dengan tapak segitiga ekstra lebar siap bekerja di lahan basah gambut.",
+    category: 'Sewa Alat Berat',
+    tags: ["#bulldozer-rawa","#bulldozer-lgp","#lahan-gambut","#kebun-sawit","jasa sewa alat berat per jam","jual alat berat baru & bekas","harga rental alat berat bulanan","vendor pengadaan alat berat"],
+    relatedService: { label: 'Layanan Sewa Alat Berat', href: '/sewa-alat-berat/' },
+    datePublished: '2026-12-14',
+    dateModified: '2026-12-14',
+    author: 'Tim Teknis Sentra Alat Berat',
+    sections: [
+      {
+            "heading": "Teknologi Low Ground Pressure: Mencegah Alat Amblas di Atas Rawa",
+            "content": [
+                  "Kunci keunggulan bulldozer rawa terletak pada distribusi tekanan tapak tanah (ground pressure). Dengan menggunakan sepatu track berbentuk segitiga bertapak lebar (swamp shoe) selebar 910 mm hingga 1.100 mm, tekanan alat berat ke atas tanah dipangkas hingga hanya sekitar 0.28–0.34 kg/cm²—bahkan lebih ringan dibanding injakan telapak kaki manusia.",
+                  "Track frame yang diperpanjang juga memberikan daya apung (flotation) yang stabil saat mendorong tumpukan gambut basah dan meratakan jalur rintisan tanggul kanal perkebunan."
+            ],
+            "highlights": [
+                  "Lebar tapak sepatu track segitiga 910–1.100 mm untuk daya apung optimal di lahan lunak.",
+                  "Pisau Straight Tilt Blade berpola lebar untuk mendorong vegetasi pakis dan gambut basah dalam volume besar.",
+                  "Sistem seal undercarriage kedap air untuk mencegah lumpur gambut masuk ke bearing roller."
+            ]
+      },
+      {
+            "heading": "Jasa Sewa, Jual Beli & Harga Pengadaan Alat Berat Siap Kerja",
+            "content": [
+                  "Membutuhkan jasa sewa/rental alat berat (per jam, harian, bulanan) atau mencari jual alat berat baru & bekas berkualitas siap kerja? Sentra Alat Berat menyediakan armada Excavator, Bulldozer, Mobile Crane, Dump Truck, Wheel Loader, Vibro Roller, hingga Forklift lengkap dengan operator ber-SIO dan dukungan mobilisasi nasional."
+            ],
+            "highlights": [
+                  "Jasa Sewa Alat Berat All-In maupun Unit Only dengan kondisi mesin prima dan terawat.",
+                  "Jual Alat Berat Baru & Rekondisi Berkualitas lengkap dokumen serta inspeksi teknis.",
+                  "Harga Sewa & Jual Alat Berat Transparan dengan mobilisasi cepat ke lokasi proyek."
+            ]
+      }
+],
+    locationTable: {
+      heading: 'Jangkauan Layanan & Estimasi Mobilisasi Proyek Se-Indonesia',
+      description: 'Sentra Alat Berat melayani pengiriman armada dan dukungan teknisi ke seluruh wilayah proyek strategis Indonesia:',
+      rows: INDONESIA_PROJECT_LOCATIONS,
+    },
+    faqs: [
+      {
+            "question": "Apakah bulldozer rawa aman melintasi tunggul kayu tajam di lahan gambut?",
+            "answer": "Aman, asalkan operator dibekali pengalaman merobohkan dan memotong tunggul secara bertahap agar tapak track shoe tidak tersangkut pada akar kayu keras."
+      },
+      {
+            "question": "Berapa harga sewa alat berat per jam atau per bulan di Sentra Alat Berat?",
+            "answer": "Tarif sewa alat berat ditentukan oleh jenis dan kapasitas unit, durasi kontrak (minimal jam/bulanan), skema include/exclude BBM & operator, serta biaya mobilisasi. Hubungi tim kami untuk daftar harga terbaru."
+      },
+      {
+            "question": "Apakah Sentra Alat Berat juga melayani jual beli dan pengadaan unit untuk proyek?",
+            "answer": "Ya, selain layanan rental, kami melayani jual beli alat berat baru maupun bekas terinspeksi beserta dukungan spare part dan servis purnajual."
+      }
+],
+    internalLinks: [
+      {
+        anchorText: 'layanan sewa alat berat proyek konstruksi',
+        href: '/sewa-alat-berat/',
+        context: 'Konsultasikan ketersediaan unit dan jadwal mobilisasi di',
+      },
+      {
+        anchorText: 'pencarian suku cadang spare part alat berat',
+        href: '/spare-part-alat-berat/',
+        context: 'Komponen mesin diesel, filter, dan seal silinder tersedia di',
+      },
+      {
+        anchorText: 'service perbaikan teknisi alat berat panggilan',
+        href: '/service-alat-berat/',
+        context: 'Penanganan keluhan mesin dan hidrolik lapangan dapat diajukan di',
+      },
+      {
+        anchorText: 'pengadaan unit alat berat baru dan rekondisi',
+        href: '/jual-alat-berat/',
+        context: 'Cek katalog unit kerja siap pakai pada opsi',
+      },
+      {
+        anchorText: 'pengajuan penawaran resmi via WhatsApp',
+        href: '/kontak/',
+        context: 'Dapatkan rincian penawaran tertulis dengan menghubungi',
+      },
+    ],
+  },
+  {
+    slug: 'sewa-mobile-crane-50-ton-erection-konstruksi',
+    title: "Sewa Mobile Crane 50 Ton untuk Erection Baja & Girder Jembatan Se-Indonesia",
+    metaDescription: "Rental mobile crane 50 ton telescopic boom untuk lifting erection rangka baja bentang lebar, penempatan girder beton pracetak, dan relokasi mesin pabrik berat.",
+    h1: "Sewa Mobile Crane 50 Ton Telescopic Boom Proyek Erection & Infrastruktur Se-Indonesia",
+    leadParagraph: "Pekerjaan pengangkatan (lifting) struktur baja bentang lebar, penempatan girder jembatan beton pracetak, hingga relokasi tangki silo reaktor pabrik menuntut akurasi daya angkat dan radius kerja yang presisi tanpa toleransi kesalahan. Sentra Alat Berat menyediakan rental Mobile Crane 50 Ton dengan boom teleskopik hidrolik bersertifikasi Kemenaker dan rigger berpengalaman.",
+    image: '/images/services/sewa-alat-berat.webp',
+    imageAlt: "Unit mobile crane 50 ton mengangkat balok girder jembatan beton dengan outrigger terpasang kokoh",
+    imageCaption: "Mobile crane 50 ton telescopic boom siap melayani pengangkatan presisi erection baja se-Indonesia.",
+    category: 'Sewa Alat Berat',
+    tags: ["#sewa-mobile-crane","#crane-50-ton","#erection-baja","#lifting-plan","#rental-crane","jasa sewa alat berat per jam","jual alat berat baru & bekas","harga rental alat berat bulanan","vendor pengadaan alat berat"],
+    relatedService: { label: 'Layanan Sewa Alat Berat', href: '/sewa-alat-berat/' },
+    datePublished: '2026-12-14',
+    dateModified: '2026-12-14',
+    author: 'Tim Teknis Sentra Alat Berat',
+    sections: [
+      {
+            "heading": "Karakteristik & Kapasitas Load Chart Mobile Crane 50 Ton",
+            "content": [
+                  "Angka 50 ton pada mobile crane merujuk pada kapasitas angkat maksimum pada radius kerja terpendek (biasanya 3 meter dari sumbu putar swing). Begitu boom teleskopik dipanjangkan hingga 38–40 meter dan radius kerja menjauh hingga 15–20 meter, kapasitas angkat aman (Safe Working Load / SWL) akan menurun mengikuti kurva load chart pabrikan.",
+                  "Unit mobile crane 50 ton kami dilengkapi sistem komputer Load Moment Indicator (LMI) digital otomatis yang menghentikan manuver hidrolik seketika bila beban melewati 90% dari batas aman, mencegah risiko crane terjungkit atau boom patah di lapangan."
+            ],
+            "highlights": [
+                  "Panjang jangkauan main boom hidrolik 10,6 meter hingga 40,5 meter plus extension jib 8,5 meter.",
+                  "Sistem kendali outrigger H-type hidrolik 4 titik dengan sensor leveling kemiringan tanah digital.",
+                  "Dilengkapi sertifikat riksa uji SILO aktif dari Disnaker dan operator mengantongi SIO Kelas I Migas/Kemenaker."
+            ]
+      },
+      {
+            "heading": "SOP Lifting Plan: Matras Baja Penahan Amblas Outrigger",
+            "content": [
+                  "Kegagalan fatal pengoperasian mobile crane 90% disebabkan oleh amblesnya tanah di bawah sepatu outrigger saat boom memutar membawa beban. Sentra Alat Berat mewajibkan pemasangan plat baja tebal (steel plate mats) minimal 20 mm berukuran 1,5 x 1,5 meter di atas bantalan kayu balok keras di setiap titik outrigger guna meratakan tekanan beban ke tanah."
+            ]
+      },
+      {
+            "heading": "Jasa Sewa, Jual Beli & Harga Pengadaan Alat Berat Siap Kerja",
+            "content": [
+                  "Membutuhkan jasa sewa/rental alat berat (per jam, harian, bulanan) atau mencari jual alat berat baru & bekas berkualitas siap kerja? Sentra Alat Berat menyediakan armada Excavator, Bulldozer, Mobile Crane, Dump Truck, Wheel Loader, Vibro Roller, hingga Forklift lengkap dengan operator ber-SIO dan dukungan mobilisasi nasional."
+            ],
+            "highlights": [
+                  "Jasa Sewa Alat Berat All-In maupun Unit Only dengan kondisi mesin prima dan terawat.",
+                  "Jual Alat Berat Baru & Rekondisi Berkualitas lengkap dokumen serta inspeksi teknis.",
+                  "Harga Sewa & Jual Alat Berat Transparan dengan mobilisasi cepat ke lokasi proyek."
+            ]
+      }
+],
+    locationTable: {
+      heading: 'Jangkauan Layanan & Estimasi Mobilisasi Proyek Se-Indonesia',
+      description: 'Sentra Alat Berat melayani pengiriman armada dan dukungan teknisi ke seluruh wilayah proyek strategis Indonesia:',
+      rows: INDONESIA_PROJECT_LOCATIONS,
+    },
+    faqs: [
+      {
+            "question": "Apakah sewa mobile crane 50 ton sudah termasuk rigger dan surat izin kerja?",
+            "answer": "Ya, paket rental kami mencakup operator ber-SIO aktif, rigger/juru ikat bersertifikat, dan dokumen uji kelayakan SILO Disnaker untuk keperluan induksi safety HSE proyek Anda."
+      },
+      {
+            "question": "Bagaimana cara menentukan apakah proyek membutuhkan crane 25 ton atau 50 ton?",
+            "answer": "Kirimkan data berat beban terberat (ton) dan jarak terjauh (radius meter) dari posisi parkir crane ke titik pemasangan. Tim engineer kami akan membuatkan simulasi Lifting Plan dan Load Chart gratis untuk Anda."
+      },
+      {
+            "question": "Berapa harga sewa alat berat per jam atau per bulan di Sentra Alat Berat?",
+            "answer": "Tarif sewa alat berat ditentukan oleh jenis dan kapasitas unit, durasi kontrak (minimal jam/bulanan), skema include/exclude BBM & operator, serta biaya mobilisasi. Hubungi tim kami untuk daftar harga terbaru."
+      },
+      {
+            "question": "Apakah Sentra Alat Berat juga melayani jual beli dan pengadaan unit untuk proyek?",
+            "answer": "Ya, selain layanan rental, kami melayani jual beli alat berat baru maupun bekas terinspeksi beserta dukungan spare part dan servis purnajual."
+      }
+],
+    internalLinks: [
+      {
+        anchorText: 'layanan sewa alat berat proyek konstruksi',
+        href: '/sewa-alat-berat/',
+        context: 'Konsultasikan ketersediaan unit dan jadwal mobilisasi di',
+      },
+      {
+        anchorText: 'pencarian suku cadang spare part alat berat',
+        href: '/spare-part-alat-berat/',
+        context: 'Komponen mesin diesel, filter, dan seal silinder tersedia di',
+      },
+      {
+        anchorText: 'service perbaikan teknisi alat berat panggilan',
+        href: '/service-alat-berat/',
+        context: 'Penanganan keluhan mesin dan hidrolik lapangan dapat diajukan di',
+      },
+      {
+        anchorText: 'pengadaan unit alat berat baru dan rekondisi',
+        href: '/jual-alat-berat/',
+        context: 'Cek katalog unit kerja siap pakai pada opsi',
+      },
+      {
+        anchorText: 'pengajuan penawaran resmi via WhatsApp',
+        href: '/kontak/',
+        context: 'Dapatkan rincian penawaran tertulis dengan menghubungi',
+      },
+    ],
+  },
+  {
+    slug: 'sewa-genset-silent-diesel-500-kva-proyek',
+    title: "Sewa Genset Silent Diesel 500 kVA Daya Proyek & Pengelasan Pipa Migas",
+    metaDescription: "Rental genset silent diesel 500 kVA (400 kW) 3-phase untuk suplai daya tower crane, batching plant beton, pengelasan pipa migas, dan backup daya darurat pabrik.",
+    h1: "Sewa Genset Silent Diesel 500 kVA untuk Proyek Konstruksi & Industri Se-Indonesia",
+    leadParagraph: "Ketiadaan jaringan listrik PLN di lokasi proyek rintisan, atau ketatnya jadwal pengecoran beton malam hari menuntut pasokan daya listrik yang stabil tanpa fluktuasi voltase. Genset Silent Diesel 500 kVA bertenaga mesin Cummins / Perkins adalah sumber tenaga andalan kontraktor untuk menggerakkan batching plant, pompa dewatering, dan mesin las pipa secara non-stop.",
+    image: '/images/services/sewa-alat-berat.webp',
+    imageAlt: "Genset silent diesel 500 kVA bersuara senyap siap menyuplai listrik proyek konstruksi",
+    imageCaption: "Genset silent 500 kVA dengan peredam suara soundproof canopy tebal siap kerja 24 jam.",
+    category: 'Sewa Alat Berat',
+    tags: ["#sewa-genset","#genset-500-kva","#genset-silent","#listrik-proyek","#genset-tambang","jasa sewa alat berat per jam","jual alat berat baru & bekas","harga rental alat berat bulanan","vendor pengadaan alat berat"],
+    relatedService: { label: 'Layanan Sewa Alat Berat', href: '/sewa-alat-berat/' },
+    datePublished: '2026-12-14',
+    dateModified: '2026-12-14',
+    author: 'Tim Teknis Sentra Alat Berat',
+    sections: [
+      {
+            "heading": "Spesifikasi Mesin Heavy-Duty & Efisiensi Konsumsi Solar",
+            "content": [
+                  "Genset silent 500 kVA (output daya prima 400 kW pada faktor daya 0,8) didukung mesin diesel turbo intercooler 6-silinder yang menghasilkan tegangan 380/220 Volt 3-phase 50 Hz dengan toleransi regulasi voltase Automatic Voltage Regulator (AVR) di bawah +- 1%.",
+                  "Tingkat kebisingan diredam oleh kanopi berinsulasi rockwool padat hingga di bawah 70 dB(A) pada jarak 7 meter, sangat aman digunakan di area perumahan padat atau proyek rumah sakit tanpa mengganggu ketenangan sekitar."
+            ],
+            "highlights": [
+                  "Konsumsi bahan bakar solar efisien: berkisar 75–85 liter/jam pada beban kerja 75% prime rating.",
+                  "Dilengkapi tangki solar harian terintegrasi di dasar sasis kapasitas 800 liter untuk 10 jam operasi.",
+                  "Panel sinkron otomatis (Automatic Transfer Switch / ATS) opsional untuk peralihan instan saat PLN padam."
+            ]
+      },
+      {
+            "heading": "Jasa Sewa, Jual Beli & Harga Pengadaan Alat Berat Siap Kerja",
+            "content": [
+                  "Membutuhkan jasa sewa/rental alat berat (per jam, harian, bulanan) atau mencari jual alat berat baru & bekas berkualitas siap kerja? Sentra Alat Berat menyediakan armada Excavator, Bulldozer, Mobile Crane, Dump Truck, Wheel Loader, Vibro Roller, hingga Forklift lengkap dengan operator ber-SIO dan dukungan mobilisasi nasional."
+            ],
+            "highlights": [
+                  "Jasa Sewa Alat Berat All-In maupun Unit Only dengan kondisi mesin prima dan terawat.",
+                  "Jual Alat Berat Baru & Rekondisi Berkualitas lengkap dokumen serta inspeksi teknis.",
+                  "Harga Sewa & Jual Alat Berat Transparan dengan mobilisasi cepat ke lokasi proyek."
+            ]
+      }
+],
+    locationTable: {
+      heading: 'Jangkauan Layanan & Estimasi Mobilisasi Proyek Se-Indonesia',
+      description: 'Sentra Alat Berat melayani pengiriman armada dan dukungan teknisi ke seluruh wilayah proyek strategis Indonesia:',
+      rows: INDONESIA_PROJECT_LOCATIONS,
+    },
+    faqs: [
+      {
+            "question": "Apakah sewa genset 500 kVA sudah termasuk kabel power dan teknisi operator?",
+            "answer": "Ya, kami menyediakan paket sewa lengkap dengan kabel power tembaga NYY 4x1x185mm sepanjang 20–50 meter, panel distribusi, serta mekanik operator standby di lokasi."
+      },
+      {
+            "question": "Berapa minimal durasi sewa genset diesel di Sentra Alat Berat?",
+            "answer": "Kami melayani sewa harian untuk event/standby darurat, sewa bulanan untuk proyek konstruksi, hingga kontrak tahunan pabrik industri."
+      },
+      {
+            "question": "Berapa harga sewa alat berat per jam atau per bulan di Sentra Alat Berat?",
+            "answer": "Tarif sewa alat berat ditentukan oleh jenis dan kapasitas unit, durasi kontrak (minimal jam/bulanan), skema include/exclude BBM & operator, serta biaya mobilisasi. Hubungi tim kami untuk daftar harga terbaru."
+      },
+      {
+            "question": "Apakah Sentra Alat Berat juga melayani jual beli dan pengadaan unit untuk proyek?",
+            "answer": "Ya, selain layanan rental, kami melayani jual beli alat berat baru maupun bekas terinspeksi beserta dukungan spare part dan servis purnajual."
+      }
+],
+    internalLinks: [
+      {
+        anchorText: 'layanan sewa alat berat proyek konstruksi',
+        href: '/sewa-alat-berat/',
+        context: 'Konsultasikan ketersediaan unit dan jadwal mobilisasi di',
+      },
+      {
+        anchorText: 'pencarian suku cadang spare part alat berat',
+        href: '/spare-part-alat-berat/',
+        context: 'Komponen mesin diesel, filter, dan seal silinder tersedia di',
+      },
+      {
+        anchorText: 'service perbaikan teknisi alat berat panggilan',
+        href: '/service-alat-berat/',
+        context: 'Penanganan keluhan mesin dan hidrolik lapangan dapat diajukan di',
+      },
+      {
+        anchorText: 'pengadaan unit alat berat baru dan rekondisi',
+        href: '/jual-alat-berat/',
+        context: 'Cek katalog unit kerja siap pakai pada opsi',
+      },
+      {
+        anchorText: 'pengajuan penawaran resmi via WhatsApp',
+        href: '/kontak/',
+        context: 'Dapatkan rincian penawaran tertulis dengan menghubungi',
+      },
+    ],
   }
 ];
 
