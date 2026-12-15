@@ -1,0 +1,215 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { BUSINESS_INFO } from '../data/businessInfo';
+import { buildFaqSchema, getBreadcrumbSchema, getServiceSchema } from '../utils/seo';
+import { generateGeneralInquiryUrl } from '../utils/whatsapp';
+
+const waUrl = generateGeneralInquiryUrl('Pengadaan Chemical Tambang (Dust Suppressant / Soil Stabilizer / Release Agent)');
+
+const chemicalProducts = [
+  {
+    name: 'Dust Suppressant Agent',
+    fungsi: 'Emulsi polimer pengikat partikel debu halus di jalan hauling, stockpile, dan area loading tambang.',
+    manfaat: 'Menekan frekuensi penyiraman water truck hingga 50%–70%, menjaga visibilitas operator, dan melindungi filter udara alat berat.',
+    aplikasi: 'Jalan hauling batubara/nikel, stockpile, crusher, dan quarry.',
+  },
+  {
+    name: 'Wetting Agent',
+    fungsi: 'Surfaktan penurun tegangan permukaan air agar air cepat meresap ke material hidrofobik seperti batubara.',
+    manfaat: 'Efektif meredam debu kering di conveyor, hopper crusher, dan titik pemuatan tanpa membuat material terlalu basah.',
+    aplikasi: 'Stockpile batubara, transfer point conveyor, dan area crushing.',
+  },
+  {
+    name: 'Soil Stabilizer',
+    fungsi: 'Aditif pengikat dan penstabil struktur tanah jalan hauling tambang agar lebih padat dan tahan beban berat.',
+    manfaat: 'Mengurangi jalan berlubang/berlumpur, menekan frekuensi perawatan motor grader, dan memperpanjang umur ban dump truck.',
+    aplikasi: 'Subgrade & permukaan jalan hauling, akses tambang, dan area parkir alat berat.',
+  },
+  {
+    name: 'Release Agent & Maintenance Chemical',
+    fungsi: 'Pelapis anti-lengket bak dump truck/bucket excavator serta chemical pembersih & perawatan armada tambang.',
+    manfaat: 'Mencegah tanah liat, ore nikel, dan batubara menempel di bak vessel sehingga ritase lebih cepat dan aman dari risiko terguling.',
+    aplikasi: 'Bak dump truck tronton/HD, bucket excavator, wheel loader, dan workshop alat berat.',
+  },
+];
+
+const faqs = [
+  {
+    q: 'Mengapa penyiraman air biasa saja kurang optimal untuk jalan hauling tambang?',
+    a: 'Air biasa cepat menguap di cuaca panas dan memiliki tegangan permukaan tinggi sehingga sulit membasahi debu batubara yang bersifat hidrofobik. Penambahan Dust Suppressant dan Wetting Agent mengikat partikel debu jauh lebih lama sehingga menghemat solar dan ritase water truck.',
+  },
+  {
+    q: 'Apakah Dust Suppressant dan Soil Stabilizer aman bagi ban alat berat dan lingkungan K3?',
+    a: 'Ya, formulasi chemical tambang berbasis polimer dan surfaktan non-korosif dirancang aman terhadap karet ban, komponen undercarriage, serta mendukung kepatuhan K3 pernapasan pekerja tambang.',
+  },
+  {
+    q: 'Bagaimana skema kemasan dan pengiriman chemical tambang ke luar Pulau Jawa?',
+    a: 'Tersedia kemasan jerigen, drum 200 liter, hingga IBC tank 1.000 liter sesuai kebutuhan site. Sentra Alat Berat melayani pengiriman ke site tambang Kalimantan, Sumatera, Sulawesi, hingga Papua via kargo darat dan kapal laut.',
+  },
+  {
+    q: 'Apakah bisa konsultasi dosis pencampuran (dilution ratio) sesuai kondisi jalan tambang kami?',
+    a: 'Bisa. Informasikan panjang jalan hauling, intensitas lalu lintas dump truck, jenis tanah/komoditas (batubara, nikel, quarry), serta kapasitas water truck Anda melalui WhatsApp 0851 8300 3060 untuk rekomendasi dosis dan penawaran resmi.',
+  },
+];
+
+const serviceSchema = getServiceSchema({
+  title: 'Supplier Jual Chemical Tambang: Dust Suppressant, Soil Stabilizer & Release Agent',
+  description:
+    'Supplier jual chemical tambang untuk pengendalian debu jalan hauling, stabilisasi tanah, wetting agent batubara, dan release agent bak dump truck se-Indonesia.',
+  url: '/chemical-tambang/',
+  serviceType: 'Mining & Heavy Equipment Chemical Supply',
+  image: '/images/units/dump-truck.webp',
+});
+
+const breadcrumbSchema = getBreadcrumbSchema([
+  { name: 'Beranda', url: '/' },
+  { name: 'Chemical Tambang', url: '/chemical-tambang/' },
+]);
+
+const faqSchema = buildFaqSchema(faqs);
+---
+
+<BaseLayout
+  title="Supplier Jual Chemical Tambang & Dust Suppressant - Sentra Alat Berat"
+  description="Supplier jual chemical tambang: Dust Suppressant pengikat debu jalan hauling, Soil Stabilizer, Wetting Agent & Release Agent bak dump truck se-Indonesia."
+  jsonLd={[serviceSchema, breadcrumbSchema, faqSchema]}
+>
+  <!-- HERO -->
+  <section class="relative bg-[#020617] text-white py-10 lg:py-14 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <nav aria-label="Breadcrumb" class="text-xs text-slate-400 flex items-center gap-2">
+            <a href="/" class="hover:text-white">Beranda</a>
+            <span>/</span>
+            <span class="text-[#fbbf24] font-semibold">Chemical Tambang</span>
+          </nav>
+
+          <h1 class="text-[30px] leading-[34px] tracking-[-0.75px] md:text-[44px] md:leading-[48px] font-bold text-white">
+            Supplier Jual Chemical Tambang: Dust Suppressant, Soil Stabilizer &amp; Release Agent
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
+            Atasi masalah debu jalan hauling dan tingkatkan efisiensi operasional tambang dengan solusi chemical industri yang tepat. Tersedia Dust Suppressant Agent, Wetting Agent, Soil Stabilizer, dan Release Agent anti-lengket bak dump truck siap kirim ke site tambang seluruh Indonesia.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              data-open-rfq
+              data-rfq-category="Chemical Tambang & Operasional Hauling"
+              data-rfq-item="Dust Suppressant / Soil Stabilizer / Release Agent"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#b45309] hover:bg-[#92400e] text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
+            >
+              <span>Minta Penawaran &amp; Dosis</span>
+            </button>
+
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-50 text-white hover:text-emerald-900 text-xs sm:text-sm font-semibold transition-colors"
+            >
+              <span>WhatsApp {BUSINESS_INFO.phoneDisplay}</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl overflow-hidden border border-white/15 bg-slate-900 shadow-2xl">
+            <img
+              src="/images/units/dump-truck.webp"
+              alt="Armada dump truck hauling tambang dengan pengendalian debu Dust Suppressant dan jalan stabil"
+              width="720"
+              height="480"
+              class="w-full aspect-16/10 object-cover"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANSWER-FIRST SUMMARY & COMPARISON TABLE (GEO) -->
+  <section class="bg-white py-12 lg:py-16 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="rounded-2xl bg-amber-50/80 border border-amber-200 p-6 sm:p-8 space-y-4">
+        <h2 class="text-[22px] leading-[30px] md:text-[28px] md:leading-[36px] font-bold text-slate-950">
+          Jawaban Singkat: Solusi Chemical untuk Debu &amp; Efisiensi Operasional Tambang
+        </h2>
+        <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+          Debu pekat di jalan hauling dan stockpile menurunkan jarak pandang operator, mempercepat penyumbatan filter udara/kerusakan mesin alat berat, serta menghambat target ritase harian. Penggunaan kombinasi <strong>Dust Suppressant Agent</strong>, <strong>Wetting Agent</strong>, <strong>Soil Stabilizer</strong>, dan <strong>Release Agent</strong> terbukti menekan frekuensi siram air, mengurangi pekerjaan grading jalan, dan menekan downtime armada tambang.
+        </p>
+
+        <div class="overflow-x-auto rounded-xl border border-amber-200 bg-white">
+          <table class="w-full text-left text-xs sm:text-sm text-slate-700 border-collapse">
+            <thead class="bg-slate-900 text-white">
+              <tr>
+                <th class="px-4 py-3 font-semibold">Jenis Chemical Tambang</th>
+                <th class="px-4 py-3 font-semibold">Fungsi Utama</th>
+                <th class="px-4 py-3 font-semibold">Dampak Operasional</th>
+                <th class="px-4 py-3 font-semibold">Area Aplikasi</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              {chemicalProducts.map((item) => (
+                <tr class="hover:bg-slate-50">
+                  <td class="px-4 py-3 font-semibold text-slate-950">{item.name}</td>
+                  <td class="px-4 py-3">{item.fungsi}</td>
+                  <td class="px-4 py-3">{item.manfaat}</td>
+                  <td class="px-4 py-3">{item.aplikasi}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 3 OPERATIONAL IMPACTS -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-2">
+          <h3 class="text-base font-bold text-slate-950">1. Jaga Visibilitas &amp; Kecepatan Hauling</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Debu jalan hauling memaksa operator dump truck melambat dan meningkatkan risiko insiden. Dust Suppressant mengikat debu halus lebih lama agar cycle time ritase tetap optimal.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-2">
+          <h3 class="text-base font-bold text-slate-950">2. Kurangi Downtime &amp; Keausan Alat Berat</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Partikel debu halus mempercepat keausan filter udara, komponen bergerak, dan mesin excavator maupun truk. Jalan stabil juga mengurangi beban kerja motor grader dan suspensi armada.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-2">
+          <h3 class="text-base font-bold text-slate-950">3. Kepatuhan K3 &amp; Hemat Air Water Truck</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Melindungi pernapasan pekerja tambang dan lingkungan sekitar sekaligus menekan konsumsi air serta bahan bakar solar truk penyiram (water truck) harian.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="bg-slate-50 py-12 lg:py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <h2 class="text-[22px] leading-[30px] md:text-[28px] md:leading-[36px] font-bold text-slate-950">
+        Pertanyaan Umum Pengadaan Chemical Tambang
+      </h2>
+      <div class="space-y-3">
+        {faqs.map((item) => (
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 space-y-2">
+            <h3 class="text-sm sm:text-base font-bold text-slate-950">{item.q}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">{item.a}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="pt-4 flex flex-wrap items-center gap-4 text-xs font-semibold">
+        <a href="/sewa-alat-berat/" class="text-[#b45309] hover:text-amber-800">Sewa Alat Berat &amp; Motor Grader</a>
+        <a href="/spare-part-alat-berat/" class="text-slate-600 hover:text-slate-950">Supplier Spare Part &amp; Filter Alat Berat</a>
+        <a href="/informasi-alat-berat/jual-chemical-tambang-dust-suppressant-jalan-hauling/" class="text-slate-600 hover:text-slate-950">Panduan Lengkap Dust Suppressant Tambang</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

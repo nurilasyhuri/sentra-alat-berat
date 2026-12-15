@@ -17,6 +17,7 @@ Sentra Alat Berat adalah penyedia solusi alat berat terpadu berbasis di Malang, 
 - **Supplier Jual Spare Part Alat Berat OEM & Genuine**: https://sentraalatberat.com/spare-part-alat-berat/ — Pencarian dan pengadaan suku cadang Komatsu, Caterpillar, Hitachi, Kobelco, Doosan berdasarkan part number, PIN/serial number unit, atau foto fisik (filter solar/oli/udara, seal kit hidrolik, main pump, komponen undercarriage, engine overhaul kit).
 - **Jasa Service & Overhaul Alat Berat On-Site**: https://sentraalatberat.com/service-alat-berat/ — Mekanik panggilan langsung ke lokasi proyek untuk troubleshooting mesin diesel common rail, top/general overhaul, perbaikan pompa hidrolik & silinder bocor, kelistrikan, serta penggantian undercarriage.
 - **Jual & Sewa Truk Hino Euro 4 & Bekas**: https://sentraalatberat.com/truk-hino/ — Katalog 23 varian Hino Dutro (115 HD, 136 HD, 136 HDX 4x4/Mixer), Hino Ranger (FG 260, FM 280 JD/Mining/JM/TH, FM 340, SG 280), dan Hino Profia (ZS 4141, ZY 5041).
+- **Supplier Jual Chemical Tambang**: https://sentraalatberat.com/chemical-tambang/ — Pengadaan Dust Suppressant Agent (pengikat debu jalan hauling), Wetting Agent batubara, Soil Stabilizer jalan tambang, dan Release Agent anti-lengket bak dump truck & bucket excavator.
 
 ## Halaman Publik Utama
 - [Beranda](https://sentraalatberat.com/): Ringkasan layanan alat berat, jenis unit, alur kerja, dan FAQ.
@@ -24,6 +25,7 @@ Sentra Alat Berat adalah penyedia solusi alat berat terpadu berbasis di Malang, 
 - [Jual Alat Berat Baru & Bekas](https://sentraalatberat.com/jual-alat-berat/): Pengadaan unit alat berat siap kerja.
 - [Supplier Spare Part Alat Berat](https://sentraalatberat.com/spare-part-alat-berat/): Pencarian dan pemesanan suku cadang by part number.
 - [Jasa Service & Overhaul Alat Berat](https://sentraalatberat.com/service-alat-berat/): Layanan mekanik panggilan ke lokasi proyek.
+- [Supplier Chemical Tambang & Dust Suppressant](https://sentraalatberat.com/chemical-tambang/): Solusi pengendalian debu jalan hauling, Soil Stabilizer, dan Release Agent tambang.
 - [Katalog Jual & Sewa Truk Hino](https://sentraalatberat.com/truk-hino/): 23 varian truk Hino proyek baru & bekas.
 - [Informasi & Panduan Alat Berat](https://sentraalatberat.com/informasi-alat-berat/): Pusat panduan tarif, spesifikasi, perawatan, dan K3 alat berat.
 - [Tentang Kami](https://sentraalatberat.com/tentang-kami/): Profil dan standar operasional Sentra Alat Berat.
@@ -59,3 +61,4 @@ Sentra Alat Berat adalah penyedia solusi alat berat terpadu berbasis di Malang, 
 - [Supplier Spare Part & Jasa Ganti Undercarriage](https://sentraalatberat.com/informasi-alat-berat/panduan-ganti-undercarriage-alat-berat/)
 - [Supplier & Jual Filter Solar & Oli Alat Berat](https://sentraalatberat.com/informasi-alat-berat/tips-memilih-filter-solar-oli-alat-berat/)
 - [Syarat Uji Riksa SILO & SIO Kemenaker Alat Berat](https://sentraalatberat.com/informasi-alat-berat/panduan-uji-kelayakan-silo-alat-berat-disnaker/)
+- [Jual Chemical Tambang: Dust Suppressant, Soil Stabilizer & Release Agent](https://sentraalatberat.com/informasi-alat-berat/jual-chemical-tambang-dust-suppressant-jalan-hauling/)

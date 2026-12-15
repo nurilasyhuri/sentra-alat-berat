@@ -3129,6 +3129,111 @@ export const INITIAL_SEO_ARTICLES: SeoArticle[] = [
         "context": "Dapatkan rincian penawaran tertulis dengan menghubungi"
       }
     ]
+  },
+  {
+    "slug": "jual-chemical-tambang-dust-suppressant-jalan-hauling",
+    "title": "Jual Chemical Tambang: Dust Suppressant, Soil Stabilizer & Release Agent",
+    "metaDescription": "Supplier jual chemical tambang: Dust Suppressant pengikat debu jalan hauling, Soil Stabilizer, Wetting Agent & Release Agent bak dump truck se-Indonesia.",
+    "h1": "Supplier Jual Chemical Tambang: Solusi Debu Jalan Hauling & Efisiensi Operasional",
+    "leadParagraph": "Masalah debu pekat di jalan hauling, area stockpile, dan titik pemuatan (loading point) bukan sekadar isu estetika, melainkan penyebab langsung penurunan jarak pandang operator, penyumbatan filter udara alat berat, hingga meningkatnya downtime armada tambang. Penyiraman air biasa cepat menguap dan sulit meresap pada material batubara yang hidrofobik, sehingga penggunaan chemical tambang khusus menjadi solusi operasional yang jauh lebih efisien.",
+    "image": "/images/units/dump-truck.webp",
+    "imageAlt": "Pengendalian debu jalan hauling tambang menggunakan chemical Dust Suppressant dan Soil Stabilizer",
+    "imageCaption": "Aplikasi Dust Suppressant dan Soil Stabilizer menjaga visibilitas jalan hauling serta memperpanjang umur alat berat",
+    "category": "Chemical Tambang",
+    "tags": [
+      "jual chemical tambang",
+      "dust suppressant jalan hauling",
+      "soil stabilizer tambang",
+      "wetting agent batubara",
+      "release agent bak dump truck"
+    ],
+    "relatedService": {
+      "label": "Supplier Chemical Tambang",
+      "href": "/chemical-tambang/"
+    },
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "author": "Tim Teknis Sentra Alat Berat",
+    "sections": [
+      {
+        "heading": "Jawaban Singkat: Cara Atasi Debu & Optimalkan Operasional Tambang",
+        "content": [
+          "Untuk menekan debu jalan hauling dan mempercepat ritase armada tambang, kombinasikan Dust Suppressant Agent (emulsi polimer pengikat debu), Wetting Agent (penurun tegangan permukaan air untuk batubara), Soil Stabilizer (penstabil tanah jalan tambang), dan Release Agent (anti-lengket bak dump truck & bucket excavator). Penggunaan chemical yang tepat menekan frekuensi siram air water truck 50%–70%, menjaga jarak pandang operator, dan mengurangi kerusakan prematur filter serta mesin alat berat."
+        ],
+        "highlights": [
+          "Dust Suppressant Agent: mengikat partikel debu halus lebih tahan lama dibanding penyiraman air biasa di cuaca panas.",
+          "Wetting Agent & Soil Stabilizer: meresap cepat ke material hidrofobik dan mengurangi frekuensi grading jalan hauling.",
+          "Release Agent & Maintenance Chemical: mencegah tanah liat, ore nikel, dan batubara menempel di bak dump truck & bucket."
+        ]
+      },
+      {
+        "heading": "Dampak Masalah Debu Terhadap Produktivitas & Umur Alat Berat",
+        "content": [
+          "Di tambang batubara, nikel, maupun quarry batu split, debu tebal yang beterbangan akibat lalu lintas dump truck memaksa operator mengurangi kecepatan demi keselamatan, sehingga cycle time ritase melambat. Di saat yang sama, partikel debu halus masuk ke sistem intake udara, mempercepat keausan filter, komponen bergerak, dan memperpendek umur mesin excavator maupun truk hauling.",
+          "Dari sisi Keselamatan dan Kesehatan Kerja (K3), paparan debu berkepanjangan mengancam saluran pernapasan pekerja lapangan dan berpotensi memicu keluhan lingkungan dari area sekitar tambang."
+        ],
+        "subsections": [
+          {
+            "heading": "1. Mengapa Penyiraman Air Biasa Tidak Cukup?",
+            "content": "Air biasa menguap cepat di bawah terik matahari dan memiliki tegangan permukaan tinggi sehingga memantul dari permukaan debu batubara yang bersifat menolak air (hidrofobik). Akibatnya water truck harus bolak-balik menyiram dan menghabiskan banyak solar."
+          },
+          {
+            "heading": "2. Peran Release Agent di Bak Dump Truck & Bucket",
+            "content": "Material lengket seperti tanah liat basah dan ore nikel sering menyisakan carry-back di bak dump truck, mengurangi muatan efektif dan meningkatkan risiko truk terguling saat dumping. Release Agent membentuk lapisan pelindung anti-lengket yang mempercepat proses bongkar."
+          }
+        ],
+        "highlights": [
+          "Mengurangi konsumsi air & BBM solar water truck harian secara terukur.",
+          "Memperpanjang interval ganti filter udara dan menjaga performa mesin diesel alat berat.",
+          "Tersedia pengiriman jerigen, drum 200L, hingga IBC tank 1.000L ke seluruh site tambang Indonesia."
+        ]
+      }
+    ],
+    "locationTable": {
+      "heading": "Cakupan Pengiriman Chemical Tambang Seluruh Indonesia",
+      "description": "Sentra Alat Berat melayani pengiriman Dust Suppressant, Soil Stabilizer, Wetting Agent, dan Release Agent ke seluruh koridor pertambangan Indonesia:",
+      "rows": INDONESIA_PROJECT_LOCATIONS
+    },
+    "faqs": [
+      {
+        "question": "Apa perbedaan Dust Suppressant Agent dan Wetting Agent untuk tambang?",
+        "answer": "Dust Suppressant berbasis emulsi polimer membentuk lapisan pengikat debu tahan lama di jalan hauling dan stockpile, sedangkan Wetting Agent menurunkan tegangan permukaan air agar air langsung meresap membasahi debu kering di crusher, conveyor, dan batubara hidrofobik."
+      },
+      {
+        "question": "Apakah Soil Stabilizer bisa mengurangi frekuensi perawatan motor grader?",
+        "answer": "Ya. Soil Stabilizer meningkatkan daya ikat dan kepadatan permukaan jalan hauling sehingga jalan lebih tahan terhadap beban dump truck berat, mengurangi jalan bergelombang, dan menekan jam kerja motor grader."
+      },
+      {
+        "question": "Berapa kemasan minimal pemesanan chemical tambang di Sentra Alat Berat?",
+        "answer": "Tersedia mulai dari kemasan jerigen/pail untuk uji coba site, drum 200 liter, hingga IBC tank 1.000 liter untuk kebutuhan rutin operasional tambang."
+      },
+      {
+        "question": "Apakah melayani pengiriman ke site tambang Kalimantan, Sumatera, dan Sulawesi?",
+        "answer": "Ya, kami melayani pengiriman via ekspedisi darat, kapal Ro-Ro, hingga kontainer laut ke seluruh koridor tambang di Kalimantan Timur/Selatan, Sumatera Selatan/Riau, Sulawesi Tengah/Tenggara, hingga Papua."
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchorText": "halaman layanan supplier chemical tambang",
+        "href": "/chemical-tambang/",
+        "context": "Lihat spesifikasi lengkap Dust Suppressant, Soil Stabilizer, dan Release Agent di"
+      },
+      {
+        "anchorText": "sewa motor grader perataan jalan hauling",
+        "href": "/informasi-alat-berat/sewa-motor-grader-perataan-jalan-hauling/",
+        "context": "Untuk kombinasi perawatan fisik jalan tambang, cek layanan"
+      },
+      {
+        "anchorText": "supplier filter solar dan oli alat berat",
+        "href": "/informasi-alat-berat/tips-memilih-filter-solar-oli-alat-berat/",
+        "context": "Lengkapi proteksi mesin armada Anda melalui"
+      },
+      {
+        "anchorText": "pengajuan penawaran resmi via WhatsApp",
+        "href": "/kontak/",
+        "context": "Konsultasikan dosis pencampuran dan harga chemical tambang melalui"
+      }
+    ]
   }
 ];
 
