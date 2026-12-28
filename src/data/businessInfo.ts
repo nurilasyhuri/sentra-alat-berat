@@ -75,11 +75,19 @@ export const BUSINESS_INFO = {
       image: '/images/units/dump-truck.webp',
       alt: 'Unit dump truck untuk pengangkutan material tanah, batu, dan tambang di proyek',
     },
+    {
+      slug: 'forklift',
+      name: 'Forklift',
+      role: 'Pemindahan palet, bongkar muat gudang, logistik, dan area industri.',
+      specNote: 'Konfirmasi kapasitas angkat (2,5–5 ton), tinggi mast & unit baru/bekas',
+      image: '/images/units/forklift.webp',
+      alt: 'Unit forklift bekas dan baru siap kerja untuk bongkar muat gudang dan industri',
+    },
   ],
   faqs: [
     {
       q: 'Apakah Sentra Alat Berat melayani pengadaan dan penjualan alat berat?',
-      a: 'Ya, kami melayani penjualan unit alat berat baru dan rekondisi siap kerja (excavator, bulldozer, wheel loader, vibro roller, dump truck). Setiap unit melalui inspeksi mesin, hidrolik, dan keabsahan dokumen sebelum penawaran diajukan.',
+      a: 'Ya, kami melayani penjualan unit alat berat baru dan rekondisi siap kerja (excavator, bulldozer, wheel loader, vibro roller, dump truck, forklift). Setiap unit melalui inspeksi mesin, hidrolik, dan keabsahan dokumen sebelum penawaran diajukan.',
     },
     {
       q: 'Apakah bisa mencari spare part berdasarkan foto fisik?',
